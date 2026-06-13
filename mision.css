@@ -1,0 +1,84 @@
+/*estilo generar*/
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	background-color: #BBCEED;
+	color: #333;
+	margin: 0;
+	padding: 0;
+}
+
+/*encabezado principal*/
+h1 {
+	text-align: center;
+	background-color: #1a4a8a;
+	color: white;
+	padding: 20px;
+	margin: 0;
+}
+
+/*imagen de logotipo*/
+img {
+	display: block;
+	margin: 20px auto 10px;
+}
+
+/*eslogan*/
+h3 {
+	text-align: center;
+	color: #697587;
+	font-style: italic;
+	margin-bottom: 30px;
+}
+
+/*linea divisoria*/
+hr {
+	border: none;
+	height: 2px;
+	background-color: #B6C2D6;
+	margin: 30px auto;
+	max-width: 800px;
+}
+
+/*secciones principales*/
+section {
+	background-color: #ffffff;
+	max-width: 900px;
+	margin: 0 auto  30px;
+	padding: 20px;
+	border-radius: 8px;
+}
+
+/*subtitulos*/
+h2 {
+	color: #225ca8;
+	border-left: 6px solid #1B2536;
+	padding-left: 10px;
+	margin-top: 0;
+}
+
+/*parrafos*/
+p{
+	font-size: 16px;
+	line-height: 3px;
+}
+
+/*lista de valores*/
+ul {
+	padding-left: 20px;
+}
+li{
+	margin-bottom: 10px;
+}
+li strong {
+	color:  #556685;
+}
+
+/*pie de pagina*/
+frooter {
+	background-color: #223A63;
+	color: white;
+	text-align: center;
+	font-size: 14px;
+	padding: 15px 10px;
+	margin-top: 30px;
+}
